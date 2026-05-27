@@ -1,0 +1,8 @@
+pandas
+trackpy
+scikit-image
+numpy
+matplotlib
+tqdm
+tifffile
+spotiflow
